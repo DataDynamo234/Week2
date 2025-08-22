@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input id="val" type="">
+    <button onclick="increase()">up</button>
+    <button onclick="decrease()">down</button>
+
+    <input type="text" id="season">
+    <button onclick="checkSeason()">Check Season</button>
+</body>
+</html>
+<script>
+    function increase(){
+        let inputValue = (document.getElementById('val').value)
+        inputValue = inputValue + 2
+        document.getElementById('val').value = inputValue
+    }
+
+    function decrease(){
+        let inputValue = (document.getElementById('val').value)
+        inputValue = inputValue - 2
+        document.getElementById('val').value = inputValue
+    }
+
+
+
+    if (0){
+        console.log('wowwwww');
+        
+    }
+
+
+    function checkSeason() {
+        //winter summer autumn spring
+
+        let season = 'winter'
+        if(season === 'winter'){
+            console.log('this is winter');
+            
+        } else if (season === 'summer'){
+            console.log('this is winter');
+        }else if (season === 'autumn'){
+            console.log('this is autumn');
+        }else{
+
+        }
+   }
+</script>

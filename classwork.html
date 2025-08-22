@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="text" id="input" placeholder="Enter a number">
+    <button onclick="Add()">Add</button>
+    <p id="p"></p>
+    <div id="input"></div>
+</body>
+</html>
+
+<script>
+      let input = document.getElementById('input')
+      let p = document.querySelector('#p')
+
+      function Add() {
+        let arr = input.value.split('+')
+        let ans = Number(arr[0]) + Number(arr[1])
+        p.innerHTML = ans
+        
+      }
+</script>

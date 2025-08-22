@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="text">
+    <input type="text">
+    <button onclick="findArea()">find Area</button>
+    <p id="ans"></p>
+    <button onclick="handleReset()">reset</button>
+
+
+</body>
+</html>
+
+<script>
+    let base = document.getElementById('base')
+    let height = document.getElementById('height')
+
+    function findArea(){
+        let area = (0.5 * base * height)
+        ans.innerHTML = area
+    }
+
+    function handleReset(){
+        base.value = ''
+        height.value = ''
+        ans.innerHTML = ''
+    }
+
+
+    //number parseint
+    let string1 = '6547382'
+    string1 = parseInt(string1)
+    console.log(typeof string1 , string1);
+
+    //using the +sign
+    let string2 = '6547382'
+    string2 = +(string2)
+    console.log(typeof string2 , string2);
+    
+
+
+
+</script>
